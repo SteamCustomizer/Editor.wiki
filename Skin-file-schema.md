@@ -2,7 +2,7 @@
 Each skin has a file called `skin.json` in the root of the folder.  
 This file is an important link between visual representation and customization information.
 
-# General format
+# Format
 The file is in JSON format and consists of 6 core parts:
 
     {
@@ -53,6 +53,8 @@ Original skin site link, used as extra metadata in manager
 Description of the skin, used as extra metadata in manager
 
 ### Variables
+Variables are the core of Steam Customizer templating.  
+Read about the whole format [here.](!)
 
 ### Groups
 
