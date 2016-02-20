@@ -54,7 +54,7 @@ Description of the skin, used as extra metadata in manager
 
 ### Variables
 Variables are the core of Steam Customizer templating.  
-Read about the whole format [here.](/Schema:-Variables)
+Read about the whole format [here.](Schema:-Variables)
 
 ### Groups
 
