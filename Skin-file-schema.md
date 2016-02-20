@@ -3,11 +3,11 @@ Each skin has a file called `skin.json` in the root of the folder. This file is 
 # General format
 The file is in JSON format and consists of 6 core parts:
 
-{
-  "version": <string>,
-  "metadata": <object>,
-  "variables": <object>,
-  "groups": <object>,
-  "views": <object>,
-  "files": <object>
-}
+    {
+      "version": <string>,
+      "metadata": <object>,
+      "variables": <object>,
+      "groups": <object>,
+      "views": <object>,
+      "files": <object>
+    }
