@@ -11,3 +11,5 @@ The file is in JSON format and consists of 6 core parts:
       "views": <object>,
       "files": <object>
     }
+## Version
+Skin version number. Ideally this should be convertible into a number and should be updated in an increasing order.
