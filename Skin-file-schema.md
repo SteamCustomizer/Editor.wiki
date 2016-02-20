@@ -22,7 +22,7 @@ Ideally this should be convertible into a number and should be updated in an inc
 Metadata object:
 
     {
-      "skinBase": <string, required>, // name of the skin on which to base this skin on ("default" - Valve Steam skin)
+      "skinBase": <string, required>,
       "folderName": <string, required>,
       "name": <string, required>,
       "author": <string>,
@@ -30,3 +30,6 @@ Metadata object:
       "skinURL": <string>,
       "description": <string>
     }
+
+* skinBase
+Name of the skin on which to base this skin on ("default" - base on Valve default Steam skin)
