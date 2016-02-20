@@ -1,5 +1,5 @@
 # Introduction
-Each skin has a file called `skin.json` in the root of the folder.
+Each skin has a file called `skin.json` in the root of the folder.  
 This file is an important link between visual representation and customization information.
 
 # General format
@@ -15,7 +15,7 @@ The file is in JSON format and consists of 6 core parts:
     }
 
 ### Version
-Skin version number.
+Skin version number.  
 Ideally this should be convertible into a number and should be updated in an increasing order.
 
 ### Metadata
@@ -31,5 +31,23 @@ Metadata object:
       "description": <string>
     }
 
-* skinBase
+**skinBase** *Required*  
 Name of the skin on which to base this skin on ("default" - base on Valve default Steam skin)
+
+**folderName** *Required*  
+Name of the generated skin folder name in .../Steam/skins/ folder
+
+**name** *Required*  
+Name of the skin, rendered in GUI
+
+**author**  
+Author name, used as extra metadata in manager
+
+**authorUrl**  
+Author site link, used as extra metadata in manager
+
+**skinURL**  
+Original skin site link, used as extra metadata in manager
+
+**description**  
+Description of the skin, used as extra metadata in manager
