@@ -25,7 +25,7 @@ Metadata object:
       "skinBase": <string, required>,
       "folderName": <string, required>,
       "name": <string, required>,
-      "author": <string>,
+      "author": <string, required>,
       "authorUrl": <string>,
       "skinURL": <string>,
       "description": <string>
@@ -40,7 +40,7 @@ Name of the generated skin folder name in .../Steam/skins/ folder
 **name** *Required*  
 Name of the skin, rendered in GUI
 
-**author**  
+**author** *Required*  
 Author name, used as extra metadata in manager
 
 **authorUrl**  
