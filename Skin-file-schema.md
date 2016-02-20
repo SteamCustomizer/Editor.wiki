@@ -51,3 +51,11 @@ Original skin site link, used as extra metadata in manager
 
 **description**  
 Description of the skin, used as extra metadata in manager
+
+### Variables
+
+### Groups
+
+### Views
+
+### Files
