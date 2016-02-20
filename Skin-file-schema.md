@@ -4,7 +4,7 @@ Each skin has a file called `skin.json` in the root of the folder. This file is 
 The file is in JSON format and consists of 6 core parts:
 
     {
-      "version": <string>,
+      ["version": <string>](#version),
       "metadata": <object>,
       "variables": <object>,
       "groups": <object>,
