@@ -1,7 +1,8 @@
 Welcome to the Steam Customizer Editor wiki.
 
 #Documentation
-####[Skin file schema](./Skin-file-schema)  
+####[Skin Template Structure](./Skin-Template:-structure)  
+####[Skin Template: skin.json schema](./Skin-Template:-skin.json-schema)  
 [*Schema:* Version](./Skin-file-schema#version)  
 [*Schema:* Metadata](./Skin-file-schema#metadata)  
 [*Schema:* Variables](./Schema:-Variables)  
