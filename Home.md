@@ -1,5 +1,5 @@
 Welcome to the Steam Customizer Editor wiki.  
-This wiki describes how skin authors could start making new skin or incorporate existing one with Steam Customizer.  
+This wiki describes how Steam Customizer technology works and how skin authors could start making new skin or incorporate existing one with the technology.  
 
 #Documentation
 ####[Skin Template Structure](./Skin-Template:-structure)  
