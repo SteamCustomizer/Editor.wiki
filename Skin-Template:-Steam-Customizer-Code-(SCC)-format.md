@@ -1,9 +1,11 @@
 # Introduction
-Each skin has a file called `skin.scc` in the root of the folder.  
+Each skin has a file called `skin.json` in the root of the folder.  
 This file is an important link between visual representation and customization information.
 
 # Format
 Steam Customizer Code (SCC) is heavily based on [JSON](http://www.json.org/) data-interchange format.  
+>__NOTICE:__ In contrast to JSON, SCC is capable of storing comments inside of it, despite being named as *.json  
+
 Such file consists of 6 core parts:
 
     {
@@ -58,9 +60,29 @@ Primary theme color of the skin in hexadecimal form with leading `0x`, used as e
 
 ### Variables
 Variables are the core of Steam Customizer templating.  
-Read about the whole format [here.](./Schema:-Variables)
+Read about the whole format [here.](./Format:-Variables)
 
 ### Groups
+Groups are required for variable organization.  
+They reside in `groups` object and has a format as follows: 
+ 
+    "groups":
+    {
+      <group_name>:
+      {
+        [
+          "name":
+          {
+            "default": <string>[, <language_name>: <string>, ...]
+          },
+        ]
+        "variables": [ <variable_name>[, <variable_name>, ...] ]
+      }
+    }
+
+Which could be described as such:  
+There is a group object, where each property is an object with at least `variables` property defined as an array of variable names to include in this group.  
+_Additionally_ each group can have a name object, which should contain `default` (fallback) name and any number of additional localized names.
 
 ### Views
 
