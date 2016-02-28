@@ -14,4 +14,4 @@ All views are stored in `views` directory of the skin directory: `.../example/vi
 
 Each view is rendered using `index.html` in its respective folder.
 All elements inside this HTML file are customizable by variables using `view` section's selectors in the [template file](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#views).
->__NOTICE:__ The view is rendered __only__ if it defined inside template file `view` section.
+>__NOTICE:__ The view is rendered __only__ if it is defined inside template file `view` section.
