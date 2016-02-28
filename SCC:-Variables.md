@@ -16,4 +16,4 @@ This is the bare minimum to declare a skin variable.
 The format suggests that each variable must have a type and a value.  
 All possible data types are declared in `SteamCustomizer.Types` namespace in .../SteamCustomizer/Types.js  
 
-Each data type dictates how the variable will be presented in HTML and rendered in Steam skin file (.styles, .layout, etc), along with specify type behaviour.
+Each data type dictates how the variable will be presented in HTML and rendered in Steam skin file (.styles, .layout, etc), along with specific type behaviour.
