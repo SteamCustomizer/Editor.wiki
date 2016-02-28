@@ -6,7 +6,7 @@ Welcome to the Steam Customizer Editor wiki.
 ####[Skin Template: Steam Customizer Code (SCC) format](./Skin-Template:-Steam-Customizer-Code-(SCC)-format)  
 [*Format:* Version](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#version)  
 [*Format:* Metadata](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#metadata)  
-[*Format:* Variables](./SCC:-Variables)  
+[*Format:* Variables](./Format:-Variables)  
 [*Format:* Groups](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#groups)  
 [*Format:* Views](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#views)  
 [*Format:* Files](./Skin-Template:-Steam-Customizer-Code-(SCC)-format#files)
