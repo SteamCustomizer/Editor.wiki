@@ -36,6 +36,7 @@ Metadata object:
 
 **skinBase** *Required*  
 Name of the skin on which to base this skin on ("default" - base on Valve default Steam skin)
+>__NOTICE:__ This could be used to base customized skin based on custom skin. This enabled to create customizable modifications of already created skins!  
 
 **folderName** *Required*  
 Name of the generated skin folder name in .../Steam/skins/ folder
