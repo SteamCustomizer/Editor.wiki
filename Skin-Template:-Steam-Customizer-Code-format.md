@@ -31,7 +31,8 @@ Metadata object:
       "author": <string, required>,
       "authorUrl": <string>,
       "skinURL": <string>,
-      "description": <string>
+      "description": <string>,
+      "themeVariable": <string>
     }
 
 **skinBase** *Required*  
@@ -56,8 +57,8 @@ Original skin site link, used as extra metadata in manager
 **description**  
 Description of the skin, used as extra metadata in manager
 
-**color**  
-Primary theme color of the skin in hexadecimal form with leading `0x`, used as extra metadata in manager
+**themeVariable**  
+Color variable name which value would be used as skin theme color
 
 ### Variables
 Variables are the core of Steam Customizer templating.  
