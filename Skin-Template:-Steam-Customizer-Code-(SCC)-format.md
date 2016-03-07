@@ -3,8 +3,8 @@ Each skin has a file called `skin.json` in the root of the folder.
 This file is an important link between visual representation and customization information.
 
 # Format
-Steam Customizer Code (SCC) is heavily based on [JSON](http://www.json.org/) data-interchange format.  
->__NOTICE:__ In contrast to JSON, SCC is capable of storing comments inside of it, despite being named as *.json  
+Steam Customizer Code is heavily based on [JSON](http://www.json.org/) data-interchange format.  
+>__NOTICE:__ In contrast to JSON, Steam Customizer Code is capable of storing comments inside of it, despite being named as *.json  
 
 Such file consists of 6 core parts:
 
